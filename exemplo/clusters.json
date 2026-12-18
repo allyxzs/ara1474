@@ -1,0 +1,136 @@
+{
+  "clusters": [
+    {
+      "name": "Pleiades (M45)",
+      "constellation": "Taurus",
+      "ra_h": 3.78,
+      "dec_deg": 24.12,
+      "distance_ly": 444,
+      "age_myr": 100,
+      "stars": 1000,
+      "angular_arcmin": 110,
+      "magnitude": 1.6
+    },
+    {
+      "name": "Hyades",
+      "constellation": "Taurus",
+      "ra_h": 4.45,
+      "dec_deg": 15.87,
+      "distance_ly": 153,
+      "age_myr": 625,
+      "stars": 300,
+      "angular_arcmin": 330,
+      "magnitude": 0.5
+    },
+    {
+      "name": "Praesepe (M44)",
+      "constellation": "Cancer",
+      "ra_h": 8.67,
+      "dec_deg": 19.98,
+      "distance_ly": 577,
+      "age_myr": 600,
+      "stars": 1000,
+      "angular_arcmin": 95,
+      "magnitude": 3.7
+    },
+    {
+      "name": "Double Cluster",
+      "constellation": "Perseus",
+      "ra_h": 2.32,
+      "dec_deg": 57.13,
+      "distance_ly": 7500,
+      "age_myr": 14,
+      "stars": 600,
+      "angular_arcmin": 60,
+      "magnitude": 4.3
+    },
+    {
+      "name": "Wild Duck (M11)",
+      "constellation": "Scutum",
+      "ra_h": 18.85,
+      "dec_deg": -6.27,
+      "distance_ly": 6200,
+      "age_myr": 220,
+      "stars": 2900,
+      "angular_arcmin": 14,
+      "magnitude": 6.3
+    },
+    {
+      "name": "Jewel Box (NGC 4755)",
+      "constellation": "Crux",
+      "ra_h": 12.89,
+      "dec_deg": -60.37,
+      "distance_ly": 6400,
+      "age_myr": 14,
+      "stars": 100,
+      "angular_arcmin": 10,
+      "magnitude": 4.2
+    },
+    {
+      "name": "M35",
+      "constellation": "Gemini",
+      "ra_h": 6.15,
+      "dec_deg": 24.33,
+      "distance_ly": 2800,
+      "age_myr": 150,
+      "stars": 200,
+      "angular_arcmin": 28,
+      "magnitude": 5.1
+    },
+    {
+      "name": "Ptolemy Cluster (M7)",
+      "constellation": "Scorpius",
+      "ra_h": 17.9,
+      "dec_deg": -34.79,
+      "distance_ly": 980,
+      "age_myr": 200,
+      "stars": 80,
+      "angular_arcmin": 80,
+      "magnitude": 3.3
+    },
+    {
+      "name": "Alpha Persei Cluster",
+      "constellation": "Perseus",
+      "ra_h": 3.37,
+      "dec_deg": 49.0,
+      "distance_ly": 560,
+      "age_myr": 90,
+      "stars": 100,
+      "angular_arcmin": 185,
+      "magnitude": 1.2
+    },
+    {
+      "name": "Butterfly Cluster (M6)",
+      "constellation": "Scorpius",
+      "ra_h": 17.67,
+      "dec_deg": -32.22,
+      "distance_ly": 1600,
+      "age_myr": 95,
+      "stars": 80,
+      "angular_arcmin": 25,
+      "magnitude": 4.2
+    },
+    {
+      "name": "M67",
+      "constellation": "Cancer",
+      "ra_h": 8.85,
+      "dec_deg": 11.82,
+      "distance_ly": 2700,
+      "age_myr": 4000,
+      "stars": 500,
+      "angular_arcmin": 30,
+      "magnitude": 6.1
+    },
+    {
+      "name": "Owl Cluster (NGC 457)",
+      "constellation": "Cassiopeia",
+      "ra_h": 1.32,
+      "dec_deg": 58.28,
+      "distance_ly": 7900,
+      "age_myr": 21,
+      "stars": 150,
+      "angular_arcmin": 13,
+      "magnitude": 6.4
+    }
+  ]
+}
