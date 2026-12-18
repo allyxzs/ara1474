@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1474">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#050b18"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<polygon points="120,34 176,84 146,158 94,158 64,84" fill="url(#g)" opacity="0.92"/>
+<polygon points="120,34 146,158 94,158" fill="#ffffff" opacity="0.28"/>
+<polyline points="64,84 176,84" stroke="#050b18" stroke-width="4" opacity="0.45"/>
+<circle cx="52" cy="52" r="4" fill="#93c5fd"/><circle cx="192" cy="46" r="3" fill="#c4b5fd"/>
+<circle cx="198" cy="150" r="4" fill="#93c5fd"/><circle cx="44" cy="142" r="3" fill="#fcd34d"/>
+<text x="120" y="204" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#eff6ff">ARA 1474</text>
+</svg>
