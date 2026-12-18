@@ -1,0 +1,58 @@
+import json
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from .core import PORT, analyze, demo_clusters
+from .web import PAGE
+
+
+class Handler(BaseHTTPRequestHandler):
+    def _json(self, code, obj):
+        body = json.dumps(obj).encode()
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self):
+        if self.path == "/api/health":
+            self._json(200, {"ok": True, "agente": "ara1474", "porta": PORT})
+        elif self.path == "/api/demo":
+            self._json(200, analyze(demo_clusters()))
+        elif self.path in ("/", "/index.html"):
+            body = PAGE.encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+        else:
+            self._json(404, {"error": "not found"})
+
+    def do_POST(self):
+        if self.path != "/api/atlas":
+            self._json(404, {"error": "not found"})
+            return
+        try:
+            length = int(self.headers.get("Content-Length", 0))
+            data = json.loads(self.rfile.read(length) or b"{}")
+            if isinstance(data, list):
+                clusters, latitude, min_stars = data, -23.5, 0
+            else:
+                clusters = data["clusters"]
+                latitude = data.get("latitude", -23.5)
+                min_stars = data.get("min_stars", 0)
+            self._json(200, analyze(clusters, latitude, min_stars))
+        except Exception as e:  # invalid input -> 400, never crash the server
+            self._json(400, {"error": str(e)})
+
+    def log_message(self, *a):
+        pass
+
+
+def make_server(port=PORT):
+    return HTTPServer(("127.0.0.1", port), Handler)
+
+
+def serve():
+    print(f"ARA 1474 Open Cluster Atlas at http://127.0.0.1:{PORT}")
+    make_server().serve_forever()
